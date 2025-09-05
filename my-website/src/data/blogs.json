@@ -1,0 +1,28 @@
+[
+  {
+    "id": "blog-1",
+    "title": "Das Kapital Raum",
+    "excerpt": "Though a lot of contemporary art nowadays is either a money laundering scheme or a method to make a quick buck, but Beuys' introduced this piece in 1980 to bring forwarded a new concept of Capital, not with money but with capability",
+    "content": "Beuys' Das Kapital Raum takes a revolutionary stand against the meaning of Capital as a monetory value and instead introduces Capital to be measured as potential, knowledge and creative energy. The blackboards aren't just boards but a potential space for ideas and inscriptions. The Piano is not to play music but to represent creativity and human labor and the axe is the symbol for taking action",
+    "images": ["/pic1.jpg", 
+                "/pic2.JPG"]
+  },
+  {
+    "id": "blog-2",
+    "title": "Giovanni vs Caravaggio",
+    "excerpt": "Here I have attached two paintings. One titled 'Cupid as Victor' by Caravaggio and other titled 'Divine Love Conquering Over Earthly Love' by Giovanni",
+    "content": "Beauty of these two paintings is that both are supposed to be competitors of a particular ideal \n and ideal of love \n\n which love is superior? Caravaggio suggests the Earthly Love (that is love of senses) supersedes things like art, inscriptions and science. Which is suggested by items laying near Cupid's feet in the first picture \n\n Giovanni contests this opinion by his painting of Saint Michael defeating Cupid. As a portrayal of how fleeting the superficiallity of Earthly 'sensual' love is. Divine loves comes on top",
+    "images": ["/blog21.JPG", "/blog22.JPG"]
+  },
+{
+    "id": "blog-3",
+    "title": "Abstraction as a Language of Liberty",
+    "excerpt": "Abstraction as a Language of Liberty. Artists see abstract painting as a dynamic corporeal process",
+    "content": "1. Tales for W. Turner whispers of skies dissolving into color — Fred Thieler takes Turner's radiant storms and translates them into pure atmosphere, where paint drifts like cloud and light itself becomes a memory. \n\n 2. Willi Baumeister's Aru 5, where a dark form stands at the center like a magnetic core, both void and source. Around it, limbs of color stretch outward — a cosmic dance between emptiness and emergence, between the pull of mystery and the push of creation.\n\n 3. Hans Hartung's T1957-15 strikes like a flash across silence. Here gesture itself is the subject: sweeping black marks that record movement, energy, the physical immediacy of hand and body. It's not depiction but inscription - the trace of force made visible.\n\n4. Judit Reigl's Centre de Dominance gathers this energy into orbit, her strokes circling, colliding, converging on a gravitational heart. It's a canvas that feels alive with tension, as if the paint itself is spinning toward a center that both anchors and releases. To me it shows a tired old face turning away from the populous which represents how power creates tension and turbidity as seen at the center",
+    "images": ["/blog31.jpg", "/blog4.jpg", "/blog33.jpg", "blog32.jpg"]
+  }
+
+]
+
+
+

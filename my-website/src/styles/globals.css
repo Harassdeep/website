@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+    --background: #0a0a0a;
+    --foreground: #f0f0f0;
+    --card: rgba(255, 255, 255, 0.1);
+    --card-foreground: #f0f0f0;
+    --popover: rgba(20, 20, 30, 0.95);
+    --popover-foreground: #f0f0f0;
+    --primary: #8b5cf6;
+    --primary-foreground: #ffffff;
+    --secondary: rgba(139, 92, 246, 0.2);
+    --secondary-foreground: #f0f0f0;
+    --muted: rgba(255, 255, 255, 0.1);
+    --muted-foreground: #a0a0a0;
+    --accent: rgba(236, 72, 153, 0.2);
+    --accent-foreground: #f0f0f0;
+    --destructive: #ef4444;
+    --destructive-foreground: #ffffff;
+    --border: rgba(255, 255, 255, 0.1);
+    --input: rgba(255, 255, 255, 0.1);
+    --ring: rgba(139, 92, 246, 0.5);
+    --radius: 0.5rem;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    max-width: 100vw;
+    overflow-x: hidden;
+}
+
+body {
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a0a1a 50%, #2a1a3a 100%);
+    background-attachment: fixed;
+    color: var(--foreground);
+    margin: 0;
+    padding: 0;
+}
+
+.glass-card {
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+}
+
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
